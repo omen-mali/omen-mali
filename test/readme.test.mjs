@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { dirname, basename } from 'node:path';
 import { renderReadme } from '../src/readme.mjs';
-import { intro, experience, mentoring, projects, footer, moreSummary } from '../src/content.mjs';
+import { intro, links, experience, mentoring, projects, footer, moreSummary } from '../src/content.mjs';
 
 const md = renderReadme();
 
@@ -50,6 +50,21 @@ test('stack cells link to official sites with labels', () => {
 test('stack labels sit outside the link so they read as plain text', () => {
   assert.match(md, /title="STM32">[^]*?<\/a><br><sub>STM32<\/sub><\/td>/);
   assert.doesNotMatch(md, /<sub>[^<]*<\/sub><\/a>/);
+});
+
+test('link row: icon and label are separate links with the space outside both', () => {
+  for (const l of links) {
+    assert.ok(md.includes(`</picture></a> <a href="${l.href}">${l.label}</a>`), l.label);
+  }
+  assert.doesNotMatch(md, /<\/picture> [^<]*<\/a>/);
+});
+
+test('icon-only links have a name for screen readers', () => {
+  for (const l of links) assert.match(md, new RegExp(`icons/light/${l.icon}\\.svg" width="\\d+" height="16" alt="${l.label}"`), l.label);
+});
+
+test('epoc title carries the registered mark', () => {
+  assert.match(md, /### \[epoc® Protocol Code Generator\]/);
 });
 
 test('build wrote the same README', () => assert.equal(readFileSync('README.md', 'utf8'), md));

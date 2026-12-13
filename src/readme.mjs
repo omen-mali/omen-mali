@@ -22,7 +22,8 @@ const banner = () => [
 
 const linkRow = () => '<p>\n' + links.map((l) => {
   const [w, h] = l.icon === 'mark' ? [49, 16] : [16, 16];
-  return `<a href="${l.href}">${icon(l.icon, w, h, '')} ${esc(l.label)}</a>`;
+  // Separate links keep the space out of the underline.
+  return `<a href="${l.href}">${icon(l.icon, w, h, l.label)}</a> <a href="${l.href}">${esc(l.label)}</a>`;
 }).join(' · \n') + '\n</p>';
 
 const details = (summary, body, open = false) =>

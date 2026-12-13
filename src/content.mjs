@@ -157,7 +157,7 @@ export const projects = [
     ],
   },
   {
-    title: 'epoc Protocol Code Generator', context: 'Siemens Healthineers', year: '2025',
+    title: 'epoc® Protocol Code Generator', context: 'Siemens Healthineers', year: '2025',
     href: 'https://momenali.com/#work',
     description: 'C#/.NET generator that turns Word and Excel protocol specs into strongly typed classes, shipped through JFrog Artifactory.',
     impact: '100+ protocol data types per platform across C++, C# and Java',

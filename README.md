@@ -10,9 +10,9 @@
 Computer Systems Engineering student at Carleton University, graduating June 2028. I write software from the hardware up. At my co-ops: C++ STM32 firmware with its C# desktop and Java Android hosts at **Siemens Healthineers**, Java test tooling at the **CRA**, and C# forensic libraries over SQLite, plist and raw binary at **Magnet Forensics**. On my own: real-time C on QNX and TypeScript developer tools.
 
 <p>
-<a href="https://momenali.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/mark.svg"><img src="assets/icons/light/mark.svg" width="49" height="16" alt=""></picture> momenali.com</a> · 
-<a href="https://www.linkedin.com/in/momen-m-ali/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/linkedin.svg"><img src="assets/icons/light/linkedin.svg" width="16" height="16" alt=""></picture> LinkedIn</a> · 
-<a href="https://momenali.com/Momen-Ali-Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/resume.svg"><img src="assets/icons/light/resume.svg" width="16" height="16" alt=""></picture> Résumé</a>
+<a href="https://momenali.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/mark.svg"><img src="assets/icons/light/mark.svg" width="49" height="16" alt="momenali.com"></picture></a> <a href="https://momenali.com">momenali.com</a> · 
+<a href="https://www.linkedin.com/in/momen-m-ali/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/linkedin.svg"><img src="assets/icons/light/linkedin.svg" width="16" height="16" alt="LinkedIn"></picture></a> <a href="https://www.linkedin.com/in/momen-m-ali/">LinkedIn</a> · 
+<a href="https://momenali.com/Momen-Ali-Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/resume.svg"><img src="assets/icons/light/resume.svg" width="16" height="16" alt="Résumé"></picture></a> <a href="https://momenali.com/Momen-Ali-Resume.pdf">Résumé</a>
 </p>
 
 ## 💼 Experience
@@ -119,7 +119,7 @@ Voice-first RAG assistant over Obsidian notes, with teammate-shared notes scoped
 
 TypeScript · Next.js · MongoDB Atlas · RAG · [repo ↗](https://github.com/VoxAssist-by-Void-Stars/VoxAssist) · [Devpost ↗](https://devpost.com/software/voxassist-ibwgkt)
 
-### [epoc Protocol Code Generator](https://momenali.com/#work) · Siemens Healthineers · 2025
+### [epoc® Protocol Code Generator](https://momenali.com/#work) · Siemens Healthineers · 2025
 
 C#/.NET generator that turns Word and Excel protocol specs into strongly typed classes, shipped through JFrog Artifactory.
 
