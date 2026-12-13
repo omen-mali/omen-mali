@@ -54,8 +54,10 @@ test('stack labels sit outside the link so they read as plain text', () => {
 
 test('link row: icon and label are separate links with the space outside both', () => {
   for (const l of links) {
-    assert.ok(md.includes(`</picture></a> <a href="${l.href}">${l.label}</a>`), l.label);
+    assert.ok(md.includes(`</picture></a>&nbsp; <a href="${l.href}">${l.label}</a>`), l.label);
   }
+  assert.equal((md.match(/<\/a>&nbsp;&nbsp;·&nbsp;&nbsp;\n/g) || []).length, links.length - 1);
+  assert.match(md, /icons\/light\/mark\.svg" width="52" height="16"/);
   assert.doesNotMatch(md, /<\/picture> [^<]*<\/a>/);
 });
 

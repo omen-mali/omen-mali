@@ -39,7 +39,8 @@ export async function renderIcon(slug, theme) {
     return svg(24, 24, `<style>${await fontFace('mono', 500, name)}</style>`
       + `<text x="12" y="${(12 + size * 0.36).toFixed(2)}" text-anchor="middle" font-family="${MONO}" font-weight="500" font-size="${size}" fill="${fg}">${esc(name)}</text>`);
   }
-  if (slug === 'mark') return svg(74, 24, `<path fill="${fg}" d="${markPaths.fg}"/><path fill="${accent}" d="${markPaths.accent}"/>`);
+  // 4 units of right padding: the 24-unit icons have built-in padding, the mark's ink runs to its edge.
+  if (slug === 'mark') return svg(78, 24, `<path fill="${fg}" d="${markPaths.fg}"/><path fill="${accent}" d="${markPaths.accent}"/>`);
   if (slug === 'linkedin') return svg(24, 24, `<path fill="${fg}" d="${LINKEDIN}"/>`);
   if (slug === 'resume') return svg(24, 24, `<g fill="none" stroke="${fg}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${RESUME}</g>`);
   throw new Error(`unknown icon ${slug}`);

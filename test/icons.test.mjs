@@ -24,6 +24,10 @@ for (const theme of ['dark', 'light']) {
   });
 }
 
+test('mark carries right padding like the 24-unit icons', async () => {
+  assert.match(await renderIcon('mark', 'dark'), /viewBox="0 0 78 24"/);
+});
+
 test('text icons fit the 24-unit box', async () => {
   for (const [slug, name] of [['qnx', 'QNX'], ['xunit', 'xUnit']]) {
     const svg = await renderIcon(slug, 'dark');
