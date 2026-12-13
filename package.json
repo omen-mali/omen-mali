@@ -1,0 +1,16 @@
+{
+  "name": "omen-mali",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/",
+    "pretest": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "fontkit": "^3.0.0",
+    "geist": "^1.10.0",
+    "simple-icons": "^16.41.0",
+    "subset-font": "^2.10.0"
+  }
+}
