@@ -7,7 +7,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Terminal window momen@momenali: ~, OTTAWA, ON. Momen Ali. Software engineer, systems to tooling. I build software that holds up, from firmware to the tools around it. Layers: tooling (java swing test automation, CRA), application (c#, .net, sqlite, MAGNET), real-time (c, qnx, posix, WI-FI ANALYZER), firmware (c++11, stm32h745, SIEMENS). Typing: embedded firmware on STM32, real-time systems on QNX, digital data parsers in C#, test &amp; build tooling, RAG and developer tooling in TypeScript.">
 </picture>
 
-Computer Systems Engineering @ at Carleton University, graduating June 2028. I write software from the hardware up. At my co-ops: C++ STM32 firmware with its C# desktop and Java Android hosts at **Siemens Healthineers**, Java test tooling at the **CRA**, and C# forensic libraries over SQLite, plist and raw binary at **Magnet Forensics**. On my own: real-time C on QNX and TypeScript developer tools.
+Computer Systems Engineering @ Carleton University, graduating June 2028. I write software from the hardware up. At my co-ops: C++ STM32 firmware with its C# desktop and Java Android hosts at **Siemens Healthineers**, Java test tooling at the **CRA**, and C# forensic libraries over SQLite, plist and raw binary at **Magnet Forensics**. On my own: real-time C on QNX and TypeScript developer tools.
 
 <p>
 <a href="https://momenali.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/mark.svg"><img src="assets/icons/light/mark.svg" width="52" height="16" alt="momenali.com"></picture></a>&nbsp; <a href="https://momenali.com">momenali.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;
